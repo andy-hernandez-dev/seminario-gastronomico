@@ -7,9 +7,8 @@ para la gestión y organización de un seminario gastronómico.
 - Python
 - Django
 - HTML
-- CSS
-- JavaScript
-- SQL (si corresponde)
+- CSS (Bootstrap)
+- SQL 
 
 ## Funcionalidades
 - Gestión del seminario.
